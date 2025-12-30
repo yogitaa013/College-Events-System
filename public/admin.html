@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <h1>🛠 Admin Panel</h1>
+    <a href="index.html">Home</a>
+    <a href="#" onclick="window.auth.signOut().then(()=>location.href='index.html')">Logout</a>
+  </header>
+
+  <section class="hero">
+    <h2>Add New Event</h2>
+    <input type="text" id="title" placeholder="Event Name">
+    <input type="date" id="date">
+    <br>
+    <button onclick="addEvent()">Add Event</button>
+  </section>
+
+  <section class="features">
+    <h2>All Events</h2>
+    <div id="admin-events" class="feature-grid"></div>
+  </section>
+
+  <!-- Firebase first -->
+  <script type="module" src="firebase.js"></script>
+
+  <!-- App logic -->
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

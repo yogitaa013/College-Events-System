@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card" style="max-width: 400px; margin: 50px auto; text-align: center; padding: 30px;">
+    <h2>🔑 Student Login</h2>
+    
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    
+    <button class="btn" onclick="login()">Login</button>
+    
+    <p style="margin-top: 15px;">
+      Don't have an account? <a href="register.html" class="btn-outline" style="padding:5px 10px;">Register</a>
+    </p>
+  </div>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

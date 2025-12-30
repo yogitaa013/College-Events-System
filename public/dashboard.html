@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <h1>🎓 College Events Dashboard</h1>
+    <a href="index.html">Home</a>
+    <a href="#" onclick="window.auth.signOut().then(()=>location.href='index.html')">Logout</a>
+  </header>
+
+  <section class="hero">
+    <h2>📅 Upcoming Events</h2>
+    <div id="events" class="feature-grid"></div>
+  </section>
+
+  <section class="features">
+    <h2>📝 My Registered Events</h2>
+    <div id="my-registrations" class="feature-grid"></div>
+  </section>
+
+  <!-- Firebase must load FIRST -->
+  <script type="module" src="firebase.js"></script>
+
+  <!-- Your app logic -->
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
